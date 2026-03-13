@@ -14,7 +14,7 @@
 
 ## 🛠️ Installation
 `ash
-git clone https://github.com/ichayan-mvpa/Nexus-NLP.git
+git clone https://github.com/HiteshParigi1/Nexus-NLP.git
 cd Nexus-NLP
 pip install -r requirements.txt
 `
